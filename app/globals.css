@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-primary: #fdf6e9;
+  --bg-secondary: #f6ead4;
+  --bg-card: #fffaf0;
+  --text-primary: #132342;
+  --text-secondary: #4a5568;
+  --accent: #eb6b1f;
+  --accent-contrast: #ffffff;
+  --border-subtle: #e7d7bd;
+}
+
+html {
+  scroll-behavior: auto;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+::selection {
+  background-color: var(--accent);
+  color: var(--accent-contrast);
+}
